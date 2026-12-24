@@ -28,7 +28,7 @@ frappe.ui.form.on('Work Order', {
 	}
 });
 
-erpnext.work_order = {
+Object.assign(erpnext.work_order, {
 	set_custom_buttons: function(frm) {
 		var doc = frm.doc;
 
@@ -278,4 +278,4 @@ erpnext.work_order = {
 			}
 		});
 	}
-};
+});
